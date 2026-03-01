@@ -118,6 +118,10 @@
 #include "llfloaterscriptrecover.h"
 // [/SL:KB]
 
+// <Bitleash>
+#include "llinventoryipcserver.h"
+// </Bitleash>
+
 #include "llfloaternotificationstabbed.h"   // <FS:SimonLsAlt/> FIRE-35118 - Add idle() processing to delete notifications
 
 #include "llspellcheck.h"
@@ -1456,6 +1460,12 @@ bool LLAppViewer::init()
     gServicePump = new LLPumpIO(gAPRPoolp);
 
     // Note: this is where gLocalSpeakerMgr and gActiveSpeakerMgr used to be instantiated.
+
+    // <Terie> IPC server
+    // Start inventory IPC server
+    LLInventoryIPCServer::start(8086);
+    // </Terie> IPC server
+
 
     LLVoiceChannel::initClass();
     LLVoiceClient::initParamSingleton(gServicePump);

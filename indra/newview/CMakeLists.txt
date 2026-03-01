@@ -498,6 +498,7 @@ set(viewer_SOURCE_FILES
     llinventorygallery.cpp
     llinventorygallerymenu.cpp
     llinventoryicon.cpp
+    llinventoryipcserver.cpp
     llinventoryitemslist.cpp
     llinventorylistener.cpp
     llinventorylistitem.cpp
@@ -1350,6 +1351,7 @@ set(viewer_HEADER_FILES
     llinventorygallery.h
     llinventorygallerymenu.h
     llinventoryicon.h
+    llinventoryipcserver.h
     llinventoryitemslist.h
     llinventorylistener.h
     llinventorylistitem.h
